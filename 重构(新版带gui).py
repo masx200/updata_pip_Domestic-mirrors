@@ -69,7 +69,8 @@ timeout = 6000
 index-url = {self.selects[radio_key]}
 trusted-host = {trusted_host.group(1)}'''
             
-            pip_path=f"{os.getenv('SystemDrive')}//Users//{os.environ['USERNAME']}//AppData//Roaming//pip" # 获取当前系统用户配置文件夹
+            # pip_path=f"{os.getenv('SystemDrive')}//Users//{os.environ['USERNAME']}//AppData//Roaming//pip" # 获取当前系统用户配置文件夹
+            pip_path = f"{os.environ['APPDATA']}\\pip"  # 上面的获取administrator改名的不行。
             os.makedirs(pip_path,exist_ok='True')   # 创建存放pip.ini的文件夹 
             with open(pip_path+'//pip.ini','w+') as fp:  #	覆盖写入
                 fp.write(pip_ini)
