@@ -2,6 +2,13 @@
 
 一款基于 Python + PySimpleGUI 开发的可视化工具，帮你一键配置 Windows 系统的 pip 国内镜像源，告别手动修改`pip.ini`的繁琐操作，大幅提升 Python 包下载速度。
 
+
+
+🔧 安装依赖
+由于工具基于 PySimpleGUI 开发，且其 5.0 及以上版本开始收费，需先安装指定的免费版本依赖：
+在命令行（CMD/PowerShell）中执行以下命令：
+``` pip install PySimpleGUI==4.60.5
+
 ## 🌟 核心功能
 
 
