@@ -7,7 +7,8 @@
 🔧 安装依赖
 由于工具基于 PySimpleGUI 开发，且其 5.0 及以上版本开始收费，需先安装指定的免费版本依赖：
 在命令行（CMD/PowerShell）中执行以下命令：
-``` pip install PySimpleGUI==4.60.5
+``` pip install PySimpleGUI==4.60.5```
+
 
 ## 🌟 核心功能
 
